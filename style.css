@@ -37,3 +37,24 @@ nav a:hover {
   text-align: center;
   font-weight: bold;
 }
+
+.large1 {
+  font-size: larger;
+  text-align: center;
+}
+
+.madrid1 {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.madrid2 {
+  text-align: left;
+}
+
+.madrid3 {
+  text-align: right;
+  float: right;
+  width: 300px;
+  height: auto;
+}
