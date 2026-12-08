@@ -2,6 +2,10 @@
   display: flex;
 }
 
+.container { 
+  flex:1:
+}
+
 nav a {
   flex:1;
   text-align:center;
@@ -48,13 +52,9 @@ nav a:hover {
   text-decoration: underline;
 }
 
-.madrid2 {
-  text-align: left;
-}
-
 .madrid3 {
-  text-align: right;
-  float: right;
-  width: 300px;
-  height: auto;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+  border: 2px solid black;
 }
