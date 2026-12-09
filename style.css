@@ -18,7 +18,7 @@ nav a {
   font-family: Arial, Helvetica, sans-serif;
   padding-top: 16px;
   padding-bottom: 16px;
-  border: 2px solid black;
+  border: 1px solid black;
 }
 
 nav a:hover {
@@ -29,11 +29,18 @@ nav a:hover {
 
 
 #image {
-  background-repeat: no-repeat;
-  background-position: center;
-  margin-right: 200px;
-  background-attachment: scroll;
-  
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 0;
+}
+
+#image img {
+  display: block;
+  width: 80%;
+  max-width: 1200px;
+  height: auto;
+  object-fit: cover;
 }
 
 .text1 {
@@ -52,9 +59,125 @@ nav a:hover {
   text-decoration: underline;
 }
 
-.madrid3 {
-  justify-content: center;
-  align-items: center;
-  text-align: center; 
-  border: 2px solid black;
+.madrid2  {
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
 }
+
+.madrid3 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: red;
+}
+
+.madrid4 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(255, 145, 0);
+}
+
+.madrid5 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: red;
+}
+
+#madrid {
+  text-align: center;
+}
+
+#madrid img {
+  display: inline-block;
+}
+
+.barcelona1 {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.barcelona2  {
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.barcelona3 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(214, 21, 21);
+}
+
+.barcelona4 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(219, 179, 0);
+}
+
+.barcelona5 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(10, 53, 196);
+}
+
+#barcelona {
+  text-align: center;
+}
+
+#barcelona img {
+  display: inline-block;
+}
+
+
+.valencia1 {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.valencia2  {
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.valencia3 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(255, 208, 0);
+}
+
+.valencia4 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(255, 0, 0);
+}
+
+.valencia5 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px; 
+  background-color: rgb(255, 208, 0);
+}
+
+#valencia {
+  text-align: center;
+}
+
+#valencia img {
+  display: inline-block;
+}
+
