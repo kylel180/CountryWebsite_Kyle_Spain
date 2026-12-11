@@ -2,9 +2,6 @@
   display: flex;
 }
 
-.container { 
-  flex:1
-}
 
 nav a {
   flex:1;
@@ -40,7 +37,6 @@ nav a:hover {
   width: 80%;
   max-width: 1200px;
   height: auto;
-  object-fit: cover;
 }
 
 .text1 {
