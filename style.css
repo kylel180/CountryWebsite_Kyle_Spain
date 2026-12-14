@@ -312,3 +312,68 @@ nav a:hover {
 #spanishimperialeagle img {
   display: inline-block;
 }
+
+.traditions1 {
+  text-align: center;
+  font-weight: bold;
+}
+
+.lasfallas1,
+.flamenco1,
+.tomatina1 {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.lasfallas2,
+.lasfallas4,
+.lasfallas5,
+.flamenco2,
+.flamenco4,
+.flamenco5,
+.tomatina2,
+.tomatina4,
+.tomatina5 {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  object-fit: cover;
+}
+
+.lasfallas2,
+.lasfallas4,
+.lasfallas5 {
+  background-color: rgb(252, 173, 4);
+}
+
+.flamenco2,
+.flamenco4,
+.flamenco5 {
+  background-color: rgb(196, 38, 38);
+}
+
+.tomatina2,
+.tomatina4,
+.tomatina5 {
+  background-color: rgb(232, 75, 48);
+}
+
+.lasfallas3,
+.flamenco3,
+.tomatina3 {
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#lasfallas,
+#flamenco,
+#tomatina {
+  text-align: center;
+}
+
+#lasfallas img,
+#flamenco img,
+#tomatina img {
+  display: inline-block;
+}
