@@ -1,13 +1,16 @@
+body {
+  text-align: center;
+}
+
 .container {
   display: flex;
 }
-
 
 nav a {
   flex:1;
   text-align:center;
   padding: 10px;
-  background-color: white;
+  background-color: rgba(255, 158, 12, 0.575);
   color:black;
   font-weight: bold;
   text-decoration: none; 
@@ -28,15 +31,11 @@ nav a:hover {
 #image {
   display: flex;
   justify-content: center;
-  width: 100%;
-  padding: 10px 0;
+  padding: 10px;
 }
 
 #image img {
-  display: block;
-  width: 80%;
-  max-width: 1200px;
-  height: auto;
+  width: 1200px;
 }
 
 .text1 {
@@ -88,7 +87,7 @@ nav a:hover {
   text-align: center;
 }
 
-#madrid img {
+#madrid {
   display: inline-block;
 }
 
@@ -130,7 +129,7 @@ nav a:hover {
   text-align: center;
 }
 
-#barcelona img {
+#barcelona {
   display: inline-block;
 }
 
@@ -173,7 +172,7 @@ nav a:hover {
   text-align: center;
 }
 
-#valencia img {
+#valencia {
   display: inline-block;
 }
 
@@ -301,14 +300,22 @@ nav a:hover {
   text-align: center;
 }
 
-#iberianlynx img {
+#iberianlynx {
   display: inline-block;
 }
 
-#iberianwolf img {
+#iberianwolf {
   display: inline-block;
 }
 
-#spanishimperialeagle img {
+#spanishimperialeagle {
   display: inline-block;
+}
+
+.spainmap {
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+  padding: 10px;
+  background-color: rgb(59, 59, 59);
 }
